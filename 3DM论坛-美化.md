@@ -4,7 +4,7 @@
 
 # [`安装此脚本`](https://github.com/XIU2/UserScript/raw/refs/heads/master/3dm-Beautification.user.js) / [`备用安装`](https://bitbucket.org/xiu2/userscript/raw/master/3dm-Beautification.user.js)
 
-> 建议搭配使用：_**[`3DM论坛增强`](https://github.com/XIU2/UserScript/wiki/%E7%9F%A5%E4%B9%8E%E7%BE%8E%E5%8C%96) - `自动回复、自动无缝翻页、清理置顶帖子、自动滚动至隐藏内容...`**_    
+> 建议搭配使用：_**[`3DM论坛增强`](https://github.com/XIU2/UserScript/wiki/3DM%E8%AE%BA%E5%9D%9B-%E5%A2%9E%E5%BC%BA) - `自动回复、自动无缝翻页、清理置顶帖子、自动滚动至隐藏内容...`**_    
 
 ## 该脚本有什么用？
 
